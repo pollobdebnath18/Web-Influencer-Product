@@ -1,0 +1,46 @@
+
+.roboto-font1 {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+main{
+    width: 1000px;
+    margin: 0 auto;
+}
+.part-1{
+    display: flex;
+    gap: 40px;
+}
+.start_part1{
+    font-size: 50px;
+    font-weight: 700;
+}
+.des_part1{
+    font-size: 15px;
+    font-weight: 600;
+}
+.btn1{
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 20px;
+    color: white;
+    padding: 10px;
+    background-color: rgba(224, 44, 109, 1);
+    border: none;
+    cursor: pointer;
+}
+.flex_left{
+
+}
+.flex_right{
+    background-image: url('../images/Circle\ design.svg');
+    background-repeat: no-repeat;
+}
+.img_cm{
+    width: 400px;
+    height: 400px;
+}
