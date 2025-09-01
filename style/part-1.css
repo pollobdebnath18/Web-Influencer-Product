@@ -44,3 +44,11 @@ main{
     width: 400px;
     height: 400px;
 }
+/* Part - 2  */
+
+.part-2{
+    width: 950px;
+    margin: 100px 300px 100px 30px;
+    display: flex;
+    justify-content: space-between;
+}
