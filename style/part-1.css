@@ -1,29 +1,33 @@
-
 .roboto-font1 {
-  font-family: "Roboto", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 700;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
 }
-main{
+
+main {
     width: 1000px;
     margin: 0 auto;
 }
-.part-1{
+
+.part-1 {
     display: flex;
     gap: 40px;
 }
-.start_part1{
+
+.start_part1 {
     font-size: 50px;
     font-weight: 700;
 }
-.des_part1{
+
+.des_part1 {
     font-size: 15px;
     font-weight: 600;
 }
-.btn1{
+
+.btn1 {
     font-size: 13px;
     font-weight: 700;
     border-radius: 20px;
@@ -33,22 +37,53 @@ main{
     border: none;
     cursor: pointer;
 }
-.flex_left{
 
-}
-.flex_right{
+.flex_left {}
+
+.flex_right {
     background-image: url('../images/Circle\ design.svg');
     background-repeat: no-repeat;
 }
-.img_cm{
+
+.img_cm {
     width: 400px;
     height: 400px;
 }
+
 /* Part - 2  */
 
-.part-2{
+.part-2 {
     width: 950px;
     margin: 100px 300px 100px 30px;
     display: flex;
     justify-content: space-between;
+}
+
+/* Responsive for small device */
+@media screen and (max-width: 576px) {
+
+    nav,
+    .part-1,
+    .part-4 {
+        display: grid;
+        flex-direction: column;
+    }
+
+    .flex_left {
+        width: 100%;
+        /*this is not working */
+    }
+
+    .flex_right {}
+
+    .part-2 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+   .img_4{
+        width: 430px;
+   }
+   .des_4{
+    width: 420px;
+   }
 }
