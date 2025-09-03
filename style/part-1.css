@@ -70,20 +70,28 @@ main {
     }
 
     .flex_left {
-        width: 100%;
-        /*this is not working */
+        width: 420px;
     }
 
-    .flex_right {}
+    .flex_right {
+        width: 400px;
+    }
 
     .part-2 {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
+        width: 500px;
     }
    .img_4{
         width: 430px;
    }
    .des_4{
     width: 420px;
+   }
+   .img_cm{
+    width: 350px;
+   }
+   .foot{
+    width: 500px;
    }
 }
